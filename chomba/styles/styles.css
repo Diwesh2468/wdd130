@@ -1,0 +1,116 @@
+
+body {
+    margin: 0;
+    background-color: #080B1A;
+    color: white;
+    font-family: "Roboto", sans-serif;
+}
+
+h1,h2,h3{
+    font-family:"orbitron",sans-serif;
+    color:#38BDF8;
+}
+/*header*/
+
+header{
+    background-color: #151d3b;
+    padding: 15px 40px;
+}
+
+.header-top{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    width: 70px;
+}
+
+.site-name{
+    font-family:"Orbitron", sans-serif;
+    color: #38BDF8;
+
+}
+ 
+header nav{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+header nav a{
+    background-color:#6447C8;
+    color:white;
+    text-decoration: none;
+    width: 160px;
+    padding: 10px 0;
+    text-align: center;
+    text-transform: uppercase;
+    border-radius: 5px;
+}
+
+header nav a.active{
+    background-color: #38BDF8;
+    color:#080B1A;
+}
+/*main*/
+main{
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+.hero{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+/*cards*/
+}
+.cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap:40px;
+}
+
+.card{
+    color: white;
+    text-decoration:none;
+
+}
+
+.card img{
+    width: 100%;
+    height:180px;
+    object-fit: cover;
+}
+
+.card h3, .card p{
+    margin:5px 0;
+}
+
+.facts{
+    margin-top:60px;
+}
+
+.facts ol{
+    list-style-position: inside;
+    padding: 0;
+}
+
+/*footer*/
+footer{
+    background-color: #151D3B;
+    text-align: center;
+    padding: 20px;
+}
+
+.tagline {
+    font-family:"Orbitron", sans-serif;
+    color:#38BDF8 ;
+
+}
+footer nav a {
+    color:white;
+    text-decoration: none;
+    margin: 0 30px;
+}
