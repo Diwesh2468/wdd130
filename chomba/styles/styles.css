@@ -88,7 +88,11 @@ main{
     object-fit: cover;
     margin-bottom: 30px;
 }
-
+.hero.whole{
+    height: 400px;
+    object-fit: contain;
+    background-color: black;
+}
 section{
     margin:40px 0;
 }
