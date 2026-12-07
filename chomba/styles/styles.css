@@ -1,4 +1,4 @@
-
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;500&display=swap');
 body {
     margin: 0;
     background-color: #080B1A;
@@ -10,6 +10,16 @@ body {
 h1,h2,h3{
     font-family:"orbitron",sans-serif;
     color:#38BDF8;
+}
+h1,h2,h3{
+    margin: 30px 0 15px;
+}
+p{
+    margin: 0 0 20px;
+}
+.intro p{
+    max-width: 750px;
+    margin: 0 auto 20px;
 }
 /*header*/
 
@@ -98,14 +108,12 @@ section{
 
 .card img{
     width: 100%;
-    aspect-ratio: 4/3;
-    height:auto;
+    height: 300px;
     object-fit: cover;
     border-radius: 8px;
 }
-
 .card h3, .card p{
-    margin:5px 0;
+    margin:10px 0;
 }
 
 .facts{
@@ -178,3 +186,68 @@ footer nav a{
 footer nav a:hover{
     color: #38BDF8;
 }
+
+/*solar system page*/
+.planets {
+    display:grid;
+    grid-template-columns:  1fr 1fr;
+    gap: 40px;
+    text-align: left;
+}
+
+.planet img{
+    display: block;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+}
+
+.planet h3{
+    margin: 5px 0;
+}
+
+.planet p{
+    margin: 0;
+}
+
+
+/*universe page*/
+
+.topic{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    text-align: left;
+}
+.topic img{
+    width: 45%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.topic h2{
+    font-size: 1.2rem;
+    margin-top: 0;
+}
+
+/*small screens*/
+ @media(max-width: 700px){
+    header,footer{
+        padding: 15px 20px;
+    }
+ 
+ .cards,
+ .planets{
+    grid-template-columns: 1fr;
+ }
+ .topic{
+    flex-direction: column;
+ }
+
+ .topic img{
+    width: 100%;
+ }
+ }
