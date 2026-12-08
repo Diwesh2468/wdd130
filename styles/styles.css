@@ -30,7 +30,7 @@ header img{
 
 nav ul{
     display: grid;
-    grid-template-columns: repeat(4,auto);
+    grid-template-columns: repeat(5,auto);
     justify-content: end;
     gap: 25px;
     list-style: none;
@@ -132,4 +132,14 @@ footer{
 
 main>h1{
     grid-column: 1/-1;
+}
+
+
+/* client report page*/
+.report section{
+    grid-column:1/-1;
+}
+
+.report p{
+    line-height:1.6;
 }
